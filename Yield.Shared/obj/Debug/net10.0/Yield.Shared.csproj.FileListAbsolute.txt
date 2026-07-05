@@ -1,0 +1,11 @@
+C:\Learn C#\4. Practice Prompts\Lecture 176 - yield statement\Yield.Shared\bin\Debug\net10.0\Yield.Shared.deps.json
+C:\Learn C#\4. Practice Prompts\Lecture 176 - yield statement\Yield.Shared\bin\Debug\net10.0\Yield.Shared.dll
+C:\Learn C#\4. Practice Prompts\Lecture 176 - yield statement\Yield.Shared\bin\Debug\net10.0\Yield.Shared.pdb
+C:\Learn C#\4. Practice Prompts\Lecture 176 - yield statement\Yield.Shared\obj\Debug\net10.0\Yield.Shared.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\4. Practice Prompts\Lecture 176 - yield statement\Yield.Shared\obj\Debug\net10.0\Yield.Shared.AssemblyInfoInputs.cache
+C:\Learn C#\4. Practice Prompts\Lecture 176 - yield statement\Yield.Shared\obj\Debug\net10.0\Yield.Shared.AssemblyInfo.cs
+C:\Learn C#\4. Practice Prompts\Lecture 176 - yield statement\Yield.Shared\obj\Debug\net10.0\Yield.Shared.csproj.CoreCompileInputs.cache
+C:\Learn C#\4. Practice Prompts\Lecture 176 - yield statement\Yield.Shared\obj\Debug\net10.0\Yield.Shared.dll
+C:\Learn C#\4. Practice Prompts\Lecture 176 - yield statement\Yield.Shared\obj\Debug\net10.0\refint\Yield.Shared.dll
+C:\Learn C#\4. Practice Prompts\Lecture 176 - yield statement\Yield.Shared\obj\Debug\net10.0\Yield.Shared.pdb
+C:\Learn C#\4. Practice Prompts\Lecture 176 - yield statement\Yield.Shared\obj\Debug\net10.0\ref\Yield.Shared.dll

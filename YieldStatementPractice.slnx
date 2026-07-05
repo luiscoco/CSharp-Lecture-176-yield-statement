@@ -1,0 +1,23 @@
+<Solution>
+  <Project Path="Prompt01_YieldPlayground/Prompt01_YieldPlayground.csproj" />
+  <Project Path="Prompt02_ListVsYield/Prompt02_ListVsYield.csproj" />
+  <Project Path="Prompt03_DeferredExecution/Prompt03_DeferredExecution.csproj" />
+  <Project Path="Prompt04_ResumeAfterYield/Prompt04_ResumeAfterYield.csproj" />
+  <Project Path="Prompt05_YieldBreak/Prompt05_YieldBreak.csproj" />
+  <Project Path="Prompt06_CustomFiltering/Prompt06_CustomFiltering.csproj" />
+  <Project Path="Prompt07_CustomProjection/Prompt07_CustomProjection.csproj" />
+  <Project Path="Prompt08_LinqLikePipeline/Prompt08_LinqLikePipeline.csproj" />
+  <Project Path="Prompt09_IEnumerableMentalModel/Prompt09_IEnumerableMentalModel.csproj" />
+  <Project Path="Prompt10_MultipleEnumeration/Prompt10_MultipleEnumeration.csproj" />
+  <Project Path="Prompt11_ToListMaterialization/Prompt11_ToListMaterialization.csproj" />
+  <Project Path="Prompt12_ResourceCleanup/Prompt12_ResourceCleanup.csproj" />
+  <Project Path="Prompt13_YieldRestrictions/Prompt13_YieldRestrictions.csproj" />
+  <Project Path="Prompt14_AsyncStreams/Prompt14_AsyncStreams.csproj" />
+  <Project Path="Prompt15_YieldVsReturn/Prompt15_YieldVsReturn.csproj" />
+  <Project Path="Prompt16_PerformanceAndMemory/Prompt16_PerformanceAndMemory.csproj" />
+  <Project Path="Prompt17_ProjectRefactorExample/Prompt17_ProjectRefactorExample.csproj" />
+  <Project Path="Prompt18_CommonYieldMistakes/Prompt18_CommonYieldMistakes.csproj" />
+  <Project Path="Prompt19_YieldTests/Prompt19_YieldTests.csproj" />
+  <Project Path="Prompt20_FinalReview/Prompt20_FinalReview.csproj" />
+  <Project Path="Yield.Shared/Yield.Shared.csproj" />
+</Solution>

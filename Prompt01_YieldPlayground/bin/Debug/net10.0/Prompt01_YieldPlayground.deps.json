@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Prompt01_YieldPlayground/1.0.0": {
+        "dependencies": {
+          "Yield.Shared": "1.0.0"
+        },
+        "runtime": {
+          "Prompt01_YieldPlayground.dll": {}
+        }
+      },
+      "Yield.Shared/1.0.0": {
+        "runtime": {
+          "Yield.Shared.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Prompt01_YieldPlayground/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Yield.Shared/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
